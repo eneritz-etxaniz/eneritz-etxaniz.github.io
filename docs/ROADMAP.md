@@ -5,7 +5,7 @@ Tasks in order. Each one should fit in one pull request.
 ## Base
 
 - [ ] Set up the project with Astro, React, TypeScript, Tailwind, ESLint, Prettier and Vitest
-- [ ] Run lint, tests and the build on every pull request with GitHub Actions
+- [x] Run lint, tests and the build on every pull request with GitHub Actions
 - [ ] Deploy `main` to GitHub Pages with GitHub Actions
 - [ ] Languages with Astro i18n: Spanish by default and English, with the other four ready to add
 - [ ] Base layout: header, footer, language switcher and readable typography
