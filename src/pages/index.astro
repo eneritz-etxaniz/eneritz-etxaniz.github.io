@@ -1,7 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getTranslator } from '../i18n/getTranslator';
+
+const t = getTranslator('es');
 ---
 
-<BaseLayout title="eneritz-etxaniz.github.io">
+<BaseLayout title={t('home.title')} lang="es">
   <main class="mx-auto max-w-prose p-6"></main>
 </BaseLayout>

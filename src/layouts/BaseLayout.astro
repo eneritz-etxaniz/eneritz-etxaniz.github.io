@@ -1,12 +1,13 @@
 ---
 import '../styles/global.css';
+import { DEFAULT_LOCALE, type Locale } from '../i18n/locales';
 
 interface Props {
   title: string;
-  lang?: string;
+  lang?: Locale;
 }
 
-const { title, lang = 'es' } = Astro.props;
+const { title, lang = DEFAULT_LOCALE } = Astro.props;
 ---
 
 <!doctype html>
